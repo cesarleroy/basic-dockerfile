@@ -33,13 +33,14 @@ Docker version 28.3.2, build 578ccf6
 
     ```bash
     git clone https://github.com/cesarleroy/basic-dockerfile.git
-    cd hello-docker
+    cd basic-dockerfile
     ```
 
-    or made
+    or using SSH:
 
     ```bash
     git clone git@github.com:cesarleroy/basic-dockerfile.git
+    cd basic-dockerfile
     ```
 
 2. **Build the Docker image**:
